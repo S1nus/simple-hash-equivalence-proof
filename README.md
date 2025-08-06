@@ -1,0 +1,1 @@
+![hash compression / equivalence proof](hasheqproof.jpg)

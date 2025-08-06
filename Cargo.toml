@@ -1,0 +1,12 @@
+[package]
+name = "uhc-poc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sha3 = "0.10"
+celestia-types = "0.13"
+eq-common = "0.1.11"
+serde_json = "1.0.142"
+hex = "0.4.3"
+ark-test-curves = {version="0.5.0", features=["bls12_381_curve"]}
